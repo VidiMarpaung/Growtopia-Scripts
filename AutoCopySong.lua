@@ -1,3 +1,4 @@
+-- VERSION: GITHUB UPDATE TEST 001
 --------------------------------------------------
 -- AUTO COPY SONG v3.5 - GROWLAUNCHER MODULE
 -- Fix: bot tidak bergerak / tidak place saat paste.
